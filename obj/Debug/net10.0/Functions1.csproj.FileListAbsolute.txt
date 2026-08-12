@@ -1,0 +1,14 @@
+C:\Users\hp\Functions\Functions1\bin\Debug\net10.0\Functions1.exe
+C:\Users\hp\Functions\Functions1\bin\Debug\net10.0\Functions1.deps.json
+C:\Users\hp\Functions\Functions1\bin\Debug\net10.0\Functions1.runtimeconfig.json
+C:\Users\hp\Functions\Functions1\bin\Debug\net10.0\Functions1.dll
+C:\Users\hp\Functions\Functions1\bin\Debug\net10.0\Functions1.pdb
+C:\Users\hp\Functions\Functions1\obj\Debug\net10.0\Functions1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Functions\Functions1\obj\Debug\net10.0\Functions1.AssemblyInfoInputs.cache
+C:\Users\hp\Functions\Functions1\obj\Debug\net10.0\Functions1.AssemblyInfo.cs
+C:\Users\hp\Functions\Functions1\obj\Debug\net10.0\Functions1.csproj.CoreCompileInputs.cache
+C:\Users\hp\Functions\Functions1\obj\Debug\net10.0\Functions1.dll
+C:\Users\hp\Functions\Functions1\obj\Debug\net10.0\refint\Functions1.dll
+C:\Users\hp\Functions\Functions1\obj\Debug\net10.0\Functions1.pdb
+C:\Users\hp\Functions\Functions1\obj\Debug\net10.0\Functions1.genruntimeconfig.cache
+C:\Users\hp\Functions\Functions1\obj\Debug\net10.0\ref\Functions1.dll
